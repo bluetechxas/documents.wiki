@@ -1,4 +1,4 @@
-Team name: Bluetechas
+Team name: Bluetechxas
 
 Team members: Pun, Claire, Javier, Sarah, Johnny
 
