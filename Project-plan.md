@@ -1,8 +1,8 @@
 Team name: Bluetechxas
 
-Team members: Pun, Claire, Javier, Sarah, Johnny
+Team members: Sawaphob, Claire, Javier, Sarah, Johnny
 
-Sprint velocity:
+Sprint velocity: ~2
 
 Collaboration tools: Jira, Github, Slack, Zoom, Figma, Lucid chart
 
